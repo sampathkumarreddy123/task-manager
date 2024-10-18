@@ -37,16 +37,33 @@
 .modal-content button {
   padding: 10px 15px; 
   margin-top: 10px;
-  background-color: #4CAF50; 
-  color: white; 
+  /* background-color: #4CAF50;  */
+  /* color: white;  */
   border: none; 
   border-radius: 5px; 
   cursor: pointer; 
   transition: background-color 0.3s; 
 }
 
-.modal-content button:hover {
+ .submit-button{
+  background-color: #4CAF50;
+  color: white;
+}
+
+ .submit-button:hover {
   background-color: #45a049; 
+}
+
+.close-button {
+  position: relative;
+  left: 130px;
+  bottom: 235px;
+  background-color: #f44336; 
+  color: white;
+}
+
+.close-button:hover {
+  background-color: #e53935; 
 }
 
 
