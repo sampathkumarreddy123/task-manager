@@ -46,11 +46,11 @@ const AddTaskModal = ({ onAddTask, onClose }) => {
             </li>
           ))}
         </ul>
-        <button onClick={handleSubmitTask} disabled={subtasks.length === 0}>
+        <button onClick={handleSubmitTask} disabled={subtasks.length === 0} className='submit-button'>
           Submit Task
         </button>
         <button onClick={onClose} className="close-button">
-          Close
+          X
         </button>
       </div>
     </div>
