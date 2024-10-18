@@ -25,6 +25,31 @@
   margin-bottom: 20px; 
 }
 
+.modal-content input {
+  width: 350px; 
+  padding: 10px;
+  margin-left: 0px;
+  margin-bottom: 10px; 
+  border: 1px solid #ccc; 
+  border-radius: 5px;
+}
+
+.modal-content button {
+  padding: 10px 15px; 
+  margin-top: 10px;
+  background-color: #4CAF50; 
+  color: white; 
+  border: none; 
+  border-radius: 5px; 
+  cursor: pointer; 
+  transition: background-color 0.3s; 
+}
+
+.modal-content button:hover {
+  background-color: #45a049; 
+}
+
+
 .subtask-preview {
   list-style-type: none; 
   padding: 0; 
