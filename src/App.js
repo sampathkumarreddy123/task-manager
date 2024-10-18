@@ -3,7 +3,7 @@ import TaskManager from './TaskManager';
 
 const App = () =>{
 return(
-  <div className='app'>
+  <div className='container'>
 <TaskManager />;
   </div>
 )

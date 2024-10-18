@@ -16,7 +16,6 @@ const TaskManager = () => {
       {showModal && (
         <AddTaskModal onAddTask={handleAddTask} onClose={() => setShowModal(false)} />
       )}
-
     </div>
   );
 };
