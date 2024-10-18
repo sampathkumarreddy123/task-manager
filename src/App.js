@@ -1,22 +1,13 @@
-
-// import './App.css';
-
-// function App() {
-//   return (
-//     <div className="App">
-
-      
-//     </div>
-//   );
-// }
-
-// export default App;
-
-// src/App.js
 import React from 'react';
 import TaskManager from './TaskManager';
 
-const App = () => <TaskManager />;
+const App = () =>{
+return(
+  <div className='app'>
+<TaskManager />;
+  </div>
+)
+} 
 
 export default App;
 

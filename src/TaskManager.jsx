@@ -1,12 +1,21 @@
 import React, { useState } from 'react';
+import AddTaskModal from './AddTaskModal';
 import './App.css';
 
 const TaskManager = () => {
   const [showModal, setShowModal] = useState(false);
+  const [tasks, setTasks] = useState([]);
+
+  const handleAddTask = (newTask) => {
+    setTasks([...tasks, newTask]);
+  };
   return (
     <div className="task-manager">
       <h1>Task Manager</h1>
       <button onClick={() => setShowModal(true)}>Add Task</button>
+      {showModal && (
+        <AddTaskModal onAddTask={handleAddTask} onClose={() => setShowModal(false)} />
+      )}
 
     </div>
   );
