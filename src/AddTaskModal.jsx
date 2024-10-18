@@ -12,6 +12,16 @@ const AddTaskModal = ({ onAddTask, onClose }) => {
     }
   };
 
+  const handleSubmitTask = () => {
+    if (title.trim()) {
+      onAddTask({ title, subtasks });
+      setTitle('');
+      setSubtasks([]);
+      onClose(); 
+    }
+  };
+
+
   return (
     <div className="modal-overlay">
       <div className="modal-content">
@@ -36,11 +46,12 @@ const AddTaskModal = ({ onAddTask, onClose }) => {
               </li>
             ))}
           </ul>
-  
+          <button onClick={handleSubmitTask} disabled={subtasks.length === 0}>
+          Submit Task
+        </button>
       </div>
     </div>
   )
 };
-
 
 export default AddTaskModal;
