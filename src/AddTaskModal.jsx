@@ -17,7 +17,7 @@ const AddTaskModal = ({ onAddTask, onClose }) => {
       onAddTask({ title, subtasks });
       setTitle('');
       setSubtasks([]);
-      onClose(); 
+      onClose();
     }
   };
 
@@ -40,14 +40,17 @@ const AddTaskModal = ({ onAddTask, onClose }) => {
         />
         <button onClick={handleAddSubtask}>Add Subtask</button>
         <ul className="subtask-preview">
-            {subtasks.map((subtask, index) => (
-              <li key={index}>
-                <span>{subtask.text}</span>
-              </li>
-            ))}
-          </ul>
-          <button onClick={handleSubmitTask} disabled={subtasks.length === 0}>
+          {subtasks.map((subtask, index) => (
+            <li key={index}>
+              <span>{subtask.text}</span>
+            </li>
+          ))}
+        </ul>
+        <button onClick={handleSubmitTask} disabled={subtasks.length === 0}>
           Submit Task
+        </button>
+        <button onClick={onClose} className="close-button">
+          Close
         </button>
       </div>
     </div>
