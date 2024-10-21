@@ -9,6 +9,11 @@ return(
   <ul className="subtask-list">
         {task.subtasks.map((subtask, index) => (
           <li key={index}>
+            <input
+              type="checkbox"
+              checked={subtask.completed}
+              onChange={() => onToggleSubtask(index)} 
+            />
             <span className={subtask.completed ? 'completed' : ''}>
               {subtask.text}
             </span>
