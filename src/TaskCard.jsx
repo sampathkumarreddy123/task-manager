@@ -6,6 +6,16 @@ const TaskCard = ({ task, onToggleSubtask }) => {
 return(
   <div className="task-card">
   <h3 className={allSubtasksCompleted ? 'completed' : ''}>{task.title}</h3>
+  <ul className="subtask-list">
+        {task.subtasks.map((subtask, index) => (
+          <li key={index}>
+            <span className={subtask.completed ? 'completed' : ''}>
+              {subtask.text}
+            </span>
+          </li>
+        ))}
+      </ul>
+
 </div>
 )
 };
