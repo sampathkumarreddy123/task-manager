@@ -10,6 +10,13 @@ const TaskManager = () => {
   const handleAddTask = (newTask) => {
     setTasks([...tasks, newTask]);
   };
+
+  const handleToggleSubtask = (taskIndex, subtaskIndex) => {
+    const updatedTasks = [...tasks];
+    updatedTasks[taskIndex].subtasks[subtaskIndex].completed = !updatedTasks[taskIndex].subtasks[subtaskIndex].completed;
+    setTasks(updatedTasks); 
+  };
+
   return (
     <div className="task-manager">
       <h1>Task Manager</h1>
