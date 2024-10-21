@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import AddTaskModal from './AddTaskModal';
+import TaskCard from './TaskCard';
 import './App.css';
 
 const TaskManager = () => {
@@ -16,6 +17,16 @@ const TaskManager = () => {
       {showModal && (
         <AddTaskModal onAddTask={handleAddTask} onClose={() => setShowModal(false)} />
       )}
+      <div className="task-list">
+        {tasks.map((task, taskIndex) => (
+          <TaskCard
+            key={taskIndex}
+            task={task}
+            onToggleSubtask={(subtaskIndex) => handleToggleSubtask(taskIndex, subtaskIndex)} 
+          />
+        ))}
+      </div>
+
     </div>
   );
 };
