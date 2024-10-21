@@ -28,7 +28,6 @@
   text-align: left;
 }
 
-
 .modal-overlay {
   position: fixed; 
   top: 0; 
@@ -106,5 +105,27 @@
   padding: 5px; 
   margin: 5px 0; 
   border-radius: 5px; 
+}
+
+.completed {
+  text-decoration: line-through; 
+  color: gray; 
+}
+
+.task-card {
+  border: 1px solid #ccc; 
+  padding: 15px; 
+  margin: 10px 0; 
+  border-radius: 8px; 
+  background-color: #f9f9f9; 
+}
+
+.subtask-list {
+  list-style-type: none; 
+  padding: 0; 
+}
+
+.subtask-list li {
+  margin: 5px 0; 
 }
 
