@@ -19,11 +19,13 @@ const TaskManager = () => {
 
   return (
     <div className="task-manager">
-      <h1>Task Manager</h1>
-      <button onClick={() => setShowModal(true)}>Add Task</button>
+      <div className='navbar'>
+      <h1 className='heading'>Task Manager</h1>
+      <button onClick={() => setShowModal(true)} className='addTaskButton'>Add Task</button>
       {showModal && (
         <AddTaskModal onAddTask={handleAddTask} onClose={() => setShowModal(false)} />
       )}
+      </div>
       <div className="task-list">
         {tasks.map((task, taskIndex) => (
           <TaskCard
